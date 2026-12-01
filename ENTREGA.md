@@ -1,11 +1,21 @@
 # Entrega — Sistema Contábil na Nuvem
 
+**Equipe Cloud 2:** Cauê, Pablo, Mateus, Thiago e Vinícius
+
+| Documento | Conteúdo |
+|---|---|
+| [docs/01-REQUISITOS.md](docs/01-REQUISITOS.md) | Inventário, requisitos, usuários, horários, RTO/RPO |
+| [docs/02-PLANO-MIGRACAO.md](docs/02-PLANO-MIGRACAO.md) | Arquitetura, cronograma, janela de mudança e rollback |
+| [docs/03-HOMOLOGACAO.md](docs/03-HOMOLOGACAO.md) | Formulário de homologação do Contábil |
+| [docs/04-TERMO-ACEITE.md](docs/04-TERMO-ACEITE.md) | Termo de aceite (não assinado) |
+| [docs/evidencias/](docs/evidencias/) | Prints e resultado dos testes na nuvem |
+
 ## 1. Acesso
 
 | | |
 |---|---|
 | **URL pública** | https://sistema-contabil-1b7w.onrender.com |
-| **Código (deploy)** | https://github.com/balbino-z/sistema-contabil (privado) |
+| **Código (deploy)** | https://github.com/balbino-z/sistema-contabil  |
 | **Código original do grupo** | https://github.com/EzzFelt/sistema-contabil |
 
 Usuários de demonstração:
@@ -80,7 +90,7 @@ São 8 testes automatizados que abrem um navegador Chromium de verdade e usam o 
 7. Relatórios: a DRE dá lucro de R$ 13.300 e o Balanço confirma a igualdade patrimonial.
 8. O perfil "consulta" não vê o menu de usuários nem consegue lançar.
 
-Resultado: **todos passando no ambiente local e na nuvem.** As telas capturadas estão em `docs/evidencias/`.
+Resultado: **todos passando no ambiente local e na nuvem.** Última execução na nuvem: 01/12/2026, 8 de 8 aprovados em 23 s ([log](docs/evidencias/testes-nuvem-2026-12-01.txt)). As telas capturadas estão em `docs/evidencias/`.
 
 Como rodar:
 ```powershell
