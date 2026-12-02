@@ -160,7 +160,7 @@ final class Auth
         $this->exigirLogin();
 
         if (!in_array($this->perfil(), $perfis, true)) {
-            throw new RuntimeException('Você não tem permissão para acessar este recurso.');
+            $this->negarAcesso('Você não tem permissão para acessar este recurso.');
         }
     }
 
@@ -169,8 +169,23 @@ final class Auth
         $this->exigirLogin();
 
         if (!$this->podeEscrever()) {
-            throw new RuntimeException('Você não tem permissão para alterar este recurso.');
+            $this->negarAcesso('Você não tem permissão para alterar este recurso.');
         }
+    }
+
+    /**
+     * Usuário logado sem o perfil necessário: no navegador, volta ao dashboard
+     * com mensagem de acesso negado, em vez de erro 500.
+     */
+    private function negarAcesso(string $mensagem): never
+    {
+        if (PHP_SAPI !== 'cli' && !headers_sent()) {
+            Flash::erro($mensagem);
+            header('Location: /Contabil/dashboard.php', true, 303);
+            exit;
+        }
+
+        throw new RuntimeException($mensagem);
     }
 
     public function podeEscrever(): bool

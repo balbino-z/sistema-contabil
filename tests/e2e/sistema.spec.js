@@ -113,3 +113,12 @@ test('perfil consulta não vê menu de usuários nem botão de novo lançamento'
   await page.getByRole('link', { name: 'Lançamentos' }).click();
   await expect(page.locator('a[href$="lancamentos/form.php"]')).toHaveCount(0);
 });
+
+test('perfil consulta abrindo endereço de admin volta ao dashboard com aviso (sem erro 500)', async ({ page }) => {
+  await entrar(page, 'consulta');
+  const resposta = await page.goto('/Contabil/usuarios/listar.php');
+  expect(resposta.status()).toBeLessThan(500);
+  await expect(page).toHaveURL(/dashboard\.php/);
+  await expect(page.getByText('Você não tem permissão para acessar este recurso.')).toBeVisible();
+  await expect(page.getByText('admin@contabil.com')).toHaveCount(0);
+});
