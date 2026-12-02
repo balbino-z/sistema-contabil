@@ -17,7 +17,7 @@
 | Front-end | Bootstrap + Bootstrap Icons via CDN | Igual (sem mudança) |
 | Configuração | Variáveis de ambiente (`getenv`) | Variáveis de ambiente no painel do Render |
 | Script de banco | **Não existia** | `database/01_schema.sql` e `02_seed.sql` |
-| Testes | **Não existiam** | 8 testes E2E com Playwright (`tests/`) |
+| Testes | **Não existiam** | 9 testes E2E com Playwright (`tests/`) |
 
 ### Tabelas do banco (6)
 `usuarios`, `empresas`, `exercicios`, `contas_contabeis`, `centros_custo`, `lancamentos`, todas ligadas por chaves estrangeiras.

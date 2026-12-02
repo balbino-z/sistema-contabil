@@ -79,7 +79,7 @@ Correções feitas no código original:
 
 ## 4. Testes (Playwright)
 
-São 8 testes automatizados que abrem um navegador Chromium de verdade e usam o sistema como um usuário faria:
+São 9 testes automatizados que abrem um navegador Chromium de verdade e usam o sistema como um usuário faria:
 
 1. A raiz do site redireciona para o login.
 2. Uma página protegida sem login volta para o login.
@@ -89,8 +89,9 @@ São 8 testes automatizados que abrem um navegador Chromium de verdade e usam o 
 6. Cria um lançamento e depois o estorna.
 7. Relatórios: a DRE dá lucro de R$ 13.300 e o Balanço confirma a igualdade patrimonial.
 8. O perfil "consulta" não vê o menu de usuários nem consegue lançar.
+9. O perfil "consulta" abrindo direto o endereço de Usuários volta ao dashboard com aviso (antes dava erro 500; corrigido em 01/12/2026).
 
-Resultado: **todos passando no ambiente local e na nuvem.** Última execução na nuvem: 01/12/2026, 8 de 8 aprovados em 23 s ([log](docs/evidencias/testes-nuvem-2026-12-01.txt)). As telas capturadas estão em `docs/evidencias/`.
+Resultado: **todos passando no ambiente local e na nuvem.** Última execução na nuvem: 01/12/2026, 9 de 9 aprovados em 23 s ([log](docs/evidencias/testes-nuvem-2026-12-01-reteste.txt)). Contagem de registros e tempo das telas: [medições](docs/evidencias/medicoes-nuvem-2026-12-01.txt). As telas capturadas estão em `docs/evidencias/`.
 
 Como rodar:
 ```powershell

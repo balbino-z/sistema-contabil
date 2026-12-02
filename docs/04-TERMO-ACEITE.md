@@ -11,7 +11,7 @@
 1. Aplicação publicada em https://sistema-contabil-1b7w.onrender.com (Render, Docker, PHP 8.3 + Apache, HTTPS).
 2. Banco de dados gerenciado Aiven for MySQL 8.4 com conexão SSL.
 3. Código adaptado no repositório `balbino-z/sistema-contabil` (Dockerfile, render.yaml, scripts SQL, suporte a SSL, correções).
-4. Testes automatizados Playwright: 8 de 8 aprovados localmente e na nuvem.
+4. Testes automatizados Playwright: 9 de 9 aprovados na nuvem (01/12/2026).
 5. Documentação: requisitos, plano de migração com rollback, formulário de homologação e `ENTREGA.md`.
 
 ## Limitações conhecidas

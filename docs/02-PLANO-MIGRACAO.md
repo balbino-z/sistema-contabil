@@ -33,7 +33,7 @@
 | 4 | Criação do banco no Aiven e suporte a SSL no PDO | 22/11/2026 | Concluída |
 | 5 | Publicação no Render (`render.yaml`) e inicialização automática do banco | 22/11/2026 | Concluída |
 | 6 | Correções: exercício fixo `id=2`, erro 500 sem login | 22/11/2026 | Concluída |
-| 7 | Testes automatizados Playwright (local e nuvem) | 22/11/2026 e 01/12/2026 | Concluída (8/8) |
+| 7 | Testes automatizados Playwright (local e nuvem) | 22/11/2026 e 01/12/2026 | Concluída (9/9, com correção do erro 500 por perfil) |
 | 8 | Documentação: requisitos, plano, homologação, termo de aceite | 01/12/2026 | Concluída |
 | 9 | Homologação pelo Departamento Contábil | A agendar | **Pendente** |
 | 10 | Assinatura do termo de aceite | Após a homologação | **Pendente** |

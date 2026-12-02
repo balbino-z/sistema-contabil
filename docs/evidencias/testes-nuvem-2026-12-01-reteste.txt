@@ -1,0 +1,14 @@
+
+Running 9 tests using 1 worker
+
+  ok 1 [chromium] › e2e\sistema.spec.js:25:1 › raiz redireciona para a tela de login (1.3s)
+  ok 2 [chromium] › e2e\sistema.spec.js:31:1 › página protegida sem login volta para o login (1.0s)
+  ok 3 [chromium] › e2e\sistema.spec.js:36:1 › login com senha errada é recusado (1.3s)
+  ok 4 [chromium] › e2e\sistema.spec.js:44:1 › dashboard mostra os totais do exercício aberto (1.8s)
+  ok 5 [chromium] › e2e\sistema.spec.js:55:1 › listagens de empresas, usuários e plano de contas (2.9s)
+  ok 6 [chromium] › e2e\sistema.spec.js:70:1 › cria um lançamento e depois estorna (4.5s)
+  ok 7 [chromium] › e2e\sistema.spec.js:95:1 › relatórios: balancete, DRE e balanço fecham (3.8s)
+  ok 8 [chromium] › e2e\sistema.spec.js:110:1 › perfil consulta não vê menu de usuários nem botão de novo lançamento (2.0s)
+  ok 9 [chromium] › e2e\sistema.spec.js:117:1 › perfil consulta abrindo endereço de admin volta ao dashboard com aviso (sem erro 500) (2.5s)
+
+  9 passed (23.0s)

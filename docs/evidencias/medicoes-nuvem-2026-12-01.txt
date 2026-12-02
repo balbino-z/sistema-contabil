@@ -1,0 +1,13 @@
+primeiro_acesso_ms 880
+usuarios 3
+empresas 2
+plano_contas_emp1 23
+lancamentos_total 15 cancelados 5
+tempo dashboard.php mediana_ms 443 max_ms 446
+tempo empresas/listar.php mediana_ms 399 max_ms 403
+tempo plano_contas/listar.php mediana_ms 415 max_ms 416
+tempo lancamentos/listar.php mediana_ms 426 max_ms 442
+tempo relatorios/balancete.php mediana_ms 459 max_ms 460
+tempo relatorios/dre.php mediana_ms 440 max_ms 449
+tempo relatorios/balanco.php mediana_ms 461 max_ms 480
+consulta_usuarios_url https://sistema-contabil-1b7w.onrender.com/Contabil/usuarios/listar.php status 500 tem_tabela_usuarios 0

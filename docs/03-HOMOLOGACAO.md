@@ -5,7 +5,7 @@
 **Consultoria:** Equipe Cloud 2 (Cauê, Pablo, Mateus, Thiago e Vinícius)
 **Responsável pelo cliente:** ________________________________  **Data:** ____/____/______
 
-> Os testes técnicos automatizados (8/8 aprovados) estão em `ENTREGA.md`. Este formulário é para o **usuário do Contábil** conferir as operações do dia a dia.
+> Os testes técnicos automatizados (9/9 aprovados) estão em `ENTREGA.md`. Este formulário é para o **usuário do Contábil** conferir as operações do dia a dia.
 > Se algo falhar: registrar na tabela de ocorrências, a consultoria corrige e o item é testado de novo.
 
 ## Roteiro de conferência
